@@ -1,5 +1,5 @@
 Gitignore contents:
-/node_modules
+`/node_modules
 /public/hot
 /public/storage
 /storage/*.key
@@ -13,4 +13,4 @@ Homestead.json
 Homestead.yaml
 npm-debug.log
 yarn-error.log
-.gitignore
+.gitignore`
