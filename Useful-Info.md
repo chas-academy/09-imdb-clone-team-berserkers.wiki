@@ -1,17 +1,17 @@
 Gitignore contents:
 ``/node_module
-/public/hot 
-/public/storage 
-/storage/*.key  
-public/vendor 
+/public/hot
+/public/storage
+/storage/*.key 
+public/vendor
 /vendor
-.env . 
-.phpunit.result.cache . 
-.env.example . 
-.gitattributes . 
-.editorconfig . 
-Homestead.json . 
-Homestead.yaml . 
-npm-debug.log . 
-yarn-error.log . 
+.env
+.phpunit.result.cache
+.env.example
+.gitattributes
+.editorconfig
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
 .gitignore`
