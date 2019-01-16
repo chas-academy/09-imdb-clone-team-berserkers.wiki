@@ -1,16 +1,17 @@
 Gitignore contents:
-`/node_modules
-/public/hot
-/public/storage
-/storage/*.key
-/vendor
-.env
-.phpunit.result.cache
-.env.example
-.gitattributes
-.editorconfig
-Homestead.json
-Homestead.yaml
-npm-debug.log
-yarn-error.log
+`/node_modules <br>
+/public/hot <br>
+/public/storage <br>
+/storage/*.key <br>
+public/vendor <br>
+/vendor <br>
+.env <br>
+.phpunit.result.cache <br>
+.env.example <br>
+.gitattributes <br>
+.editorconfig <br> 
+Homestead.json <br>
+Homestead.yaml <br>
+npm-debug.log <br>
+yarn-error.log <br>
 .gitignore`
