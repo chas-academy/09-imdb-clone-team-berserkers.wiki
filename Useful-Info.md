@@ -1,5 +1,5 @@
 Gitignore contents:
-`/node_modules <\br>
+`/node_modules <br/>
 /public/hot . 
 /public/storage . 
 /storage/*.key . 
