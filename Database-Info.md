@@ -1,3 +1,3 @@
 Database name suggestion: imdb_clone
 
-ERD Draft - [Link to Lucidchart](https://www.lucidchart.com/invitations/accept/42da808d-bcf7-4a14-b3d7-cb8a84122130) - Register for a free account if you don't have one already
+ERD Draft - [Link to Lucidchart](https://www.lucidchart.com/documents/edit/669bd813-50f9-4ddf-9b4e-73d94ec19b09/0) - Register for a free account if you don't have one already
