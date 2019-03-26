@@ -1,4 +1,4 @@
-Gitignore contents:
+<h2>Gitignore contents:</h2>
 ``/node_module
 /public/hot
 /public/storage
