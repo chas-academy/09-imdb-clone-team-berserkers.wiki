@@ -15,3 +15,5 @@ Homestead.yaml
 npm-debug.log
 yarn-error.log
 .gitignore`
+
+<h2>Get started with SCSS</h2>
