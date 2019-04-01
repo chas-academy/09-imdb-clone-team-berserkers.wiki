@@ -13,6 +13,9 @@ The next step is to create BREAD for the comments and reviews tables, I made the
     "off": "0",
     "checked": false
 }
+
 This means moderators and admins can edit a comment/review and just check the approved box to approve it.
 
 Finally I suggest adding a moderator role in Voyager that has access to browse admin full access to reviews/comments.
+
+//CHRISTIAN BLOM
