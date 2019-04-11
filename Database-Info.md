@@ -8,7 +8,7 @@ php artisan db:seed --class=VoyagerDatabaseSeeder
 And create an admin user:
 php artisan voyager:admin your@email.com --create
 
-The next step is to create BREAD for the comments and reviews tables, I made the approved column a checkbox, just set it to checkbox in the BREAD section and use the following code in the field to the right:
+**The next step is to create BREAD for the comments and reviews tables in voyager,** I made the approved column a checkbox, just set it to checkbox in the BREAD section and use the following code in the field to the right:
 
 {
     "on": "1",
